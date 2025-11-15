@@ -1,0 +1,2 @@
+# java-document
+automatic
